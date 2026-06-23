@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Block 3: Applying SOLO to Your Own Work — SOLO Taxonomy Module</title>
+<meta name="description" content="Audit, reflect on, and redesign one outcome, activity or assessment from your own context using the SOLO taxonomy.">
+<meta name="theme-color" content="#6B4E15">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header>
+  <nav class="navbar navbar-expand-lg site-navbar sticky-top" aria-label="Site navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="5" cy="19" r="2.5" fill="#3D6B8C"/>
+          <circle cx="12" cy="12" r="2.5" fill="#3D6B8C"/>
+          <circle cx="19" cy="5" r="2.5" fill="#8C3B4A"/>
+          <line x1="5" y1="19" x2="12" y2="12" stroke="#3D6B8C" stroke-width="2"/>
+          <line x1="12" y1="12" x2="19" y2="5" stroke="#8C3B4A" stroke-width="2"/>
+        </svg>
+        SOLO Taxonomy
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="block-1.html">1. What is SOLO?</a></li>
+          <li class="nav-item"><a class="nav-link" href="block-2.html">2. SOLO in practice</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="block-3.html">3. Your own work</a></li>
+          <li class="nav-item"><a class="nav-link" href="#references">References</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="progress-strip">
+    <div class="container d-flex align-items-center gap-3">
+      <div class="progress flex-grow-1" role="progressbar" aria-label="Block 3 outcomes checked off" aria-valuemin="0" aria-valuemax="100" id="lo-progress" aria-valuenow="0">
+        <div class="progress-bar" id="lo-progress-bar" style="width:0%"></div>
+      </div>
+      <small id="lo-progress-text" aria-live="polite" class="text-nowrap">0 of 3 outcomes checked off</small>
+    </div>
+  </div>
+</header>
+
+<main id="main-content">
+  <section class="block" id="block-3" aria-labelledby="block-3-title" style="--accent:var(--bronze); --accent-dark:var(--bronze-dark); --accent-text:var(--bronze-dark);">
+    <div class="container">
+
+      <div class="block-intro mb-4">
+        <span class="block-kicker mb-3"><i class="bi bi-tools" aria-hidden="true"></i> Block 3</span>
+        <h2 id="block-3-title" class="mt-3">Applying SOLO to your own design work</h2>
+        <p class="text-muted">This last block is deliberately hands-on. You'll bring something real from your own context, audit it, reflect on what you find, and then redesign it.</p>
+        <h3 class="h6 eyebrow" style="color:var(--accent);">By the end of this block, you'll be able to</h3>
+        <ul class="lo-list mt-3 mb-0">
+          <li>Audit an existing outcome, activity or assessment against the five SOLO levels</li>
+          <li>Reflect on where your own practice tends to sit, and why</li>
+          <li>Redesign one element to move it up a SOLO level</li>
+        </ul>
+      </div>
+
+      <!-- 3.1 -->
+      <article class="content-card accent-top">
+        <h3>3.1 — Self-audit</h3>
+        <p>Pick one real outcome, activity, or assessment task from your own context. Work through the checklist below.</p>
+        <p class="small text-muted">Checklist structure adapted, with attribution, from Digital Technologies Hub's "SOLO Taxonomy guide" (<a href="https://www.digitaltechnologieshub.edu.au" target="_blank" rel="noopener">digitaltechnologieshub.edu.au</a>, CC BY 4.0) — written freshly for this context rather than copied.</p>
+
+        <div class="check-list" role="group" aria-labelledby="audit-legend">
+          <p id="audit-legend" class="fw-semibold mb-1">Does your chosen element require students to…</p>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="audit-uni" data-audit="unistructural">
+            <label class="form-check-label" for="audit-uni">…identify or recall a single relevant fact or step?</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="audit-multi" data-audit="multistructural">
+            <label class="form-check-label" for="audit-multi">…identify or recall several relevant facts, treated separately?</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="audit-rel" data-audit="relational">
+            <label class="form-check-label" for="audit-rel">…explain how those facts or ideas connect to, or depend on, each other?</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="audit-ext" data-audit="extended">
+            <label class="form-check-label" for="audit-ext">…apply the underlying principle to a new situation not explicitly covered?</label>
+          </div>
+        </div>
+
+        <div class="audit-result-box mt-3" id="audit-result" aria-live="polite">Tick at least one box above to see your result.</div>
+      </article>
+
+      <!-- 3.2 -->
+      <article class="content-card accent-top">
+        <h3>3.2 — Reflection</h3>
+        <p>How is this module being run for you?</p>
+        <div class="btn-group reflect-toggle mb-3" role="group" aria-label="Choose how this module is being delivered">
+          <button type="button" class="btn btn-outline-accent active" data-reflection-mode="cohort" aria-pressed="true">As part of a cohort</button>
+          <button type="button" class="btn btn-outline-accent" data-reflection-mode="selfpaced" aria-pressed="false">Self-paced, on my own</button>
+        </div>
+
+        <div id="reflection-cohort">
+          <p>Post a short reflection (2–3 sentences) on your audit result in the discussion board. Is the level you found appropriate for where your students actually are — or is it a default you'd never consciously chosen? Read two other posts and reply to at least one with a genuine question, not just agreement.</p>
+        </div>
+        <div id="reflection-selfpaced" hidden>
+          <p>Before moving on, write 2–3 sentences for yourself: Is the level you found appropriate for where your students actually are — or is it a default you'd never consciously chosen?</p>
+        </div>
+
+        <label for="reflection-text" class="form-label fw-semibold">Your reflection</label>
+        <textarea class="form-control" id="reflection-text" rows="3" placeholder="This stays in your browser only — it isn't saved or sent anywhere."></textarea>
+      </article>
+
+      <!-- 3.3 -->
+      <article class="content-card accent-top">
+        <h3>3.3 — Redesign task</h3>
+        <p>Using the verb reference from section 2.2, rewrite your audited element so it sits <strong>one SOLO level higher</strong> than where it currently is.</p>
+        <label for="redesign-text" class="form-label fw-semibold visually-hidden">Your redesigned outcome or activity</label>
+        <textarea class="form-control" id="redesign-text" rows="3" placeholder="Write your redesigned version here…"></textarea>
+        <button class="btn btn-outline-accent btn-sm mt-2" type="button" data-bs-toggle="collapse" data-bs-target="#redesign-guidance">Show self-check guidance</button>
+        <div class="collapse mt-2" id="redesign-guidance">
+          <div class="p-3 bg-light border rounded">
+            <p class="mb-2">Check your redesign against these two questions:</p>
+            <ul>
+              <li>Does it use a verb associated with the <em>target</em> level, not the one you started at?</li>
+              <li>Could a student technically satisfy your new wording using only the <em>old</em> level of thinking?</li>
+            </ul>
+            <p class="mb-0"><strong>Common pitfall:</strong> moving to relational often fails not because the verb is wrong, but because the <em>object</em> of the verb is still a single fact rather than a relationship. "Explain photosynthesis" can still be answered shallowly; "explain how light availability and chlorophyll concentration together determine the rate of photosynthesis" pushes the same topic toward relational, because the object of "explain" is now a relationship.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3.4 -->
+      <article class="content-card accent-top">
+        <h3>3.4 — Module review and close</h3>
+        <p class="small text-muted"><i class="bi bi-check2-circle me-1" aria-hidden="true"></i>Already ticked off Blocks 1 &amp; 2 on their own pages? Great — here's Block 3's check:</p>
+        <div class="check-list">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="lo-3-1" data-lo="block3">
+            <label class="form-check-label" for="lo-3-1">I can audit a real outcome, activity, or assessment against the five SOLO levels</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="lo-3-2" data-lo="block3">
+            <label class="form-check-label" for="lo-3-2">I can reflect honestly on where my own practice tends to sit</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="lo-3-3" data-lo="block3">
+            <label class="form-check-label" for="lo-3-3">I can redesign an element to move it up a SOLO level</label>
+          </div>
+        </div>
+
+        <h4 class="h6 mt-4">Where to go next, if you want the full depth</h4>
+        <ul class="mb-0">
+          <li>Biggs, J., &amp; Tang, C. (2011). <em>Teaching for quality learning at university</em> (4th ed.) — the fullest treatment of SOLO and constructive alignment together.</li>
+          <li>Hattie, J., &amp; Brown, G. T. L. (2004). <em>Cognitive processes in asTTle: The SOLO taxonomy</em> (asTTle Technical Report #43), University of Auckland — the strongest summary of the research evidence base.</li>
+          <li>Wikipedia: <a href="https://en.wikipedia.org/wiki/Structure_of_observed_learning_outcome" target="_blank" rel="noopener">Structure of observed learning outcome</a> (CC BY-SA 4.0)</li>
+          <li>Digital Technologies Hub: <a href="https://www.digitaltechnologieshub.edu.au" target="_blank" rel="noopener">SOLO Taxonomy guide</a> (CC BY 4.0)</li>
+        </ul>
+      </article>
+
+      <nav class="page-pagination" aria-label="Module pagination">
+        <a href="block-2.html" class="btn btn-outline-secondary"><i class="bi bi-arrow-left me-1" aria-hidden="true"></i> Block 2 — SOLO in practice</a>
+        <a href="index.html" class="btn btn-accent">Back to overview <i class="bi bi-house ms-1" aria-hidden="true"></i></a>
+      </nav>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="references" aria-labelledby="ref-title">
+  <div class="container">
+    <h2 id="ref-title" class="h4">Master reference list</h2>
+    <ul class="ref-list">
+      <li>Biggs, J. B., &amp; Collis, K. F. (1982). <em>Evaluating the quality of learning: The SOLO taxonomy</em>. Academic Press.</li>
+      <li>Biggs, J., &amp; Collis, K. F. (1989). Towards a model of school-based curriculum development and assessment using the SOLO taxonomy. <em>Australian Journal of Education, 33</em>(2), 151–163.</li>
+      <li>Biggs, J., &amp; Tang, C. (2011). <em>Teaching for quality learning at university</em> (4th ed.). Open University Press/McGraw-Hill.</li>
+      <li>Biggs, J. (2014). Constructive alignment in university teaching. <em>HERDSA Review of Higher Education, 1</em>, 5–22.</li>
+      <li>Boyle, T. (2003). Design principles for authoring dynamic, reusable learning objects. <em>Australasian Journal of Educational Technology, 19</em>(1), 46–58.</li>
+      <li>Brabrand, C., &amp; Dahl, B. (2009). Using the SOLO taxonomy to analyze competence progression of university science curricula. <em>Higher Education, 58</em>(4), 531–549.</li>
+      <li>Hattie, J., &amp; Brown, G. T. L. (2004). <em>Cognitive processes in asTTle: The SOLO taxonomy</em> (asTTle Technical Report #43). University of Auckland/Ministry of Education.</li>
+      <li>Mayer, R. E., &amp; Moreno, R. (2003). Nine ways to reduce cognitive load in multimedia learning. <em>Educational Psychologist, 38</em>(1), 43–52.</li>
+      <li>Potter, M. K., &amp; Kustra, E. (2012). <em>A primer on learning outcomes and the SOLO taxonomy</em>. Centre for Teaching and Learning, University of Windsor.</li>
+      <li>Digital Technologies Hub. (n.d.). <em>SOLO Taxonomy guide</em>. (CC BY 4.0)</li>
+      <li>Wikipedia contributors. (2025). Structure of observed learning outcome. <em>Wikipedia</em>. (CC BY-SA 4.0)</li>
+      <li>World Wide Web Consortium. (2023). <em>Web Content Accessibility Guidelines (WCAG) 2.2</em>.</li>
+    </ul>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

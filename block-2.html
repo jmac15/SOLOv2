@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Block 2: SOLO in Practice — SOLO Taxonomy Module</title>
+<meta name="description" content="Writing SOLO-levelled outcomes, constructive alignment, and spotting misaligned assessment.">
+<meta name="theme-color" content="#8C3B4A">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header>
+  <nav class="navbar navbar-expand-lg site-navbar sticky-top" aria-label="Site navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="5" cy="19" r="2.5" fill="#3D6B8C"/>
+          <circle cx="12" cy="12" r="2.5" fill="#3D6B8C"/>
+          <circle cx="19" cy="5" r="2.5" fill="#8C3B4A"/>
+          <line x1="5" y1="19" x2="12" y2="12" stroke="#3D6B8C" stroke-width="2"/>
+          <line x1="12" y1="12" x2="19" y2="5" stroke="#8C3B4A" stroke-width="2"/>
+        </svg>
+        SOLO Taxonomy
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="block-1.html">1. What is SOLO?</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="block-2.html">2. SOLO in practice</a></li>
+          <li class="nav-item"><a class="nav-link" href="block-3.html">3. Your own work</a></li>
+          <li class="nav-item"><a class="nav-link" href="#references">References</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="progress-strip">
+    <div class="container d-flex align-items-center gap-3">
+      <div class="progress flex-grow-1" role="progressbar" aria-label="Block 2 outcomes checked off" aria-valuemin="0" aria-valuemax="100" id="lo-progress" aria-valuenow="0">
+        <div class="progress-bar" id="lo-progress-bar" style="width:0%"></div>
+      </div>
+      <small id="lo-progress-text" aria-live="polite" class="text-nowrap">0 of 3 outcomes checked off</small>
+    </div>
+  </div>
+</header>
+
+<main id="main-content">
+  <section class="block" id="block-2" aria-labelledby="block-2-title" style="--accent:var(--plum); --accent-dark:var(--plum-dark); --accent-text:var(--plum-dark);">
+    <div class="container">
+
+      <div class="block-intro mb-4">
+        <span class="block-kicker mb-3"><i class="bi bi-diagram-3" aria-hidden="true"></i> Block 2</span>
+        <h2 id="block-2-title" class="mt-3">SOLO in practice: outcomes, activities and constructive alignment</h2>
+        <p class="text-muted">SOLO is most useful when it stops being a marking lens and starts being a design lens. This block is about using it <em>before</em> the teaching happens.</p>
+        <h3 class="h6 eyebrow" style="color:var(--accent);">By the end of this block, you'll be able to</h3>
+        <ul class="lo-list mt-3 mb-0">
+          <li>Explain how SOLO connects to constructive alignment (outcomes ↔ activities ↔ assessment)</li>
+          <li>Use SOLO-associated verbs to write or redraft a learning outcome at a specified level</li>
+          <li>Identify which SOLO level(s) are actually being assessed in a real-ish case</li>
+        </ul>
+      </div>
+
+      <!-- 2.1 -->
+      <article class="content-card accent-top">
+        <h3>2.1 — SOLO and constructive alignment</h3>
+        <p>Constructive alignment, a concept developed by John Biggs, rests on a simple but easily-violated rule: your <strong>learning outcomes</strong>, your <strong>teaching and learning activities</strong>, and your <strong>assessment tasks</strong> should all be aimed at the same level of understanding (Biggs, 2014). If your outcome says "evaluate," your activities should give students practice evaluating, and your assessment should actually require evaluation — not recall dressed up in evaluative language.</p>
+        <p>In practice, misalignment is extremely common, and it's rarely deliberate. Nobody planned the mismatch; it just accumulates as a module is built up over time, by different people, under time pressure.</p>
+
+        <figure class="diagram-wrap mt-3 mb-3">
+          <svg viewBox="0 0 800 620" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ca-title ca-desc">
+            <title id="ca-title">Constructive alignment triangle</title>
+            <desc id="ca-desc">A triangle diagram showing Learning Outcomes, Teaching and Learning Activities, and Assessment Tasks as three connected, mutually consistent points, all aimed at the same SOLO level.</desc>
+            <rect width="800" height="620" fill="#F7F5F1"/>
+            <text x="400" y="36" text-anchor="middle" font-size="24" font-weight="700" fill="#22272B">Constructive alignment</text>
+            <text x="400" y="58" text-anchor="middle" font-size="13.5" font-style="italic" fill="#5B5F63">All three should be pitched at the same SOLO level</text>
+            <defs>
+              <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M0,0 L10,5 L0,10 z" fill="#3D6B8C"/>
+              </marker>
+            </defs>
+            <line x1="310" y1="150" x2="200" y2="455" stroke="#3D6B8C" stroke-width="2.5" marker-start="url(#arrowTeal)" marker-end="url(#arrowTeal)"/>
+            <line x1="260" y1="500" x2="540" y2="500" stroke="#3D6B8C" stroke-width="2.5" marker-start="url(#arrowTeal)" marker-end="url(#arrowTeal)"/>
+            <line x1="590" y1="455" x2="490" y2="150" stroke="#3D6B8C" stroke-width="2.5" marker-start="url(#arrowTeal)" marker-end="url(#arrowTeal)"/>
+            <circle cx="400" cy="367" r="78" fill="#FFFFFF" stroke="#8C3B4A" stroke-width="1.5" stroke-dasharray="5,4"/>
+            <text x="400" y="358" text-anchor="middle" font-size="13" font-weight="700" fill="#8C3B4A">
+              <tspan x="400">Aligned at the</tspan>
+              <tspan x="400" dy="16">same SOLO</tspan>
+              <tspan x="400" dy="16">level</tspan>
+            </text>
+            <g transform="translate(290,55)">
+              <rect width="220" height="95" rx="10" fill="#FFFFFF" stroke="#3D6B8C" stroke-width="2"/>
+              <rect width="220" height="8" rx="4" fill="#3D6B8C"/>
+              <text x="110" y="42" text-anchor="middle" font-size="16" font-weight="700" fill="#22272B">Learning</text>
+              <text x="110" y="62" text-anchor="middle" font-size="16" font-weight="700" fill="#22272B">Outcomes</text>
+              <text x="110" y="82" text-anchor="middle" font-size="11.5" fill="#5B5F63">What you intend students to achieve</text>
+            </g>
+            <g transform="translate(40,455)">
+              <rect width="220" height="95" rx="10" fill="#FFFFFF" stroke="#3D6B8C" stroke-width="2"/>
+              <rect width="220" height="8" rx="4" fill="#3D6B8C"/>
+              <text x="110" y="42" text-anchor="middle" font-size="15" font-weight="700" fill="#22272B">Teaching &amp;</text>
+              <text x="110" y="62" text-anchor="middle" font-size="15" font-weight="700" fill="#22272B">Learning Activities</text>
+              <text x="110" y="82" text-anchor="middle" font-size="11.5" fill="#5B5F63">What students practise doing</text>
+            </g>
+            <g transform="translate(540,455)">
+              <rect width="220" height="95" rx="10" fill="#FFFFFF" stroke="#3D6B8C" stroke-width="2"/>
+              <rect width="220" height="8" rx="4" fill="#3D6B8C"/>
+              <text x="110" y="42" text-anchor="middle" font-size="16" font-weight="700" fill="#22272B">Assessment</text>
+              <text x="110" y="62" text-anchor="middle" font-size="16" font-weight="700" fill="#22272B">Tasks</text>
+              <text x="110" y="82" text-anchor="middle" font-size="11.5" fill="#5B5F63">What proves they've achieved it</text>
+            </g>
+            <text x="770" y="600" text-anchor="end" font-size="11" fill="#9AA7B0">Based on Biggs (2014)</text>
+          </svg>
+        </figure>
+
+        <p>SOLO gives constructive alignment a shared ruler. Instead of debating in the abstract whether an outcome, activity, or assessment is "rigorous enough," you can ask a more concrete question: <em>which SOLO level does this actually sit at?</em></p>
+        <p class="mb-0">Misaligned modules send students confusing signals about what's actually expected of them — and students are very good at reading the <em>real</em> level of demand from the assessment, regardless of what the outcome says.</p>
+
+        <div class="further-reading mt-4">
+          <i class="bi bi-bookmark-star me-1" aria-hidden="true"></i>
+          <strong>Further reading:</strong> Biggs, J. (2014). <a href="https://herdsa.org.au/herdsa-review-higher-education-vol-1/5-22" target="_blank" rel="noopener">Constructive alignment in university teaching</a>. HERDSA Review of Higher Education, 1, 5–22. Freely available on the HERDSA website.
+        </div>
+      </article>
+
+      <!-- 2.2 -->
+      <article class="content-card accent-top">
+        <h3>2.2 — Writing SOLO-levelled outcomes</h3>
+        <p>A quick, practical note before the activity: outcomes written with vague verbs like "understand" or "know" are hard to write <em>to</em> a SOLO level, because they don't specify an observable action (Potter &amp; Kustra, 2012).</p>
+
+        <div class="table-responsive scrollx">
+          <table class="table verb-table table-bordered">
+            <caption class="visually-hidden">Typical verbs associated with each SOLO level</caption>
+            <thead><tr><th scope="col">SOLO level</th><th scope="col">Typical verbs</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Unistructural</th><td>identify, name, recall, define, follow (a single step)</td></tr>
+              <tr><th scope="row">Multistructural</th><td>list, describe, enumerate, classify, summarise (separate parts)</td></tr>
+              <tr><th scope="row">Relational</th><td>explain (why/how), compare, relate, apply (a model to its own domain), analyse, sequence</td></tr>
+              <tr><th scope="row">Extended abstract</th><td>generalise, theorise, hypothesise, evaluate, transfer (to a new domain), justify across contexts</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small text-muted">Prestructural has no associated verbs — it sits outside the intended "learning cycle" altogether (Biggs &amp; Collis, 1982).</p>
+
+        <h4 class="h6 mt-4">Activity — redraft two outcomes</h4>
+        <p>Here are two outcomes as they currently appear in a (fictional) module handbook. Rewrite each one to target the SOLO level given.</p>
+
+        <div class="mb-4">
+          <label for="redraft-1" class="form-label fw-semibold">1. "Students will understand the causes of the French Revolution." → Rewrite at the <strong>relational</strong> level.</label>
+          <textarea class="form-control" id="redraft-1" rows="2"></textarea>
+          <button class="btn btn-outline-accent btn-sm mt-2" type="button" data-bs-toggle="collapse" data-bs-target="#redraft-1-model">Show model answer</button>
+          <div class="collapse mt-2" id="redraft-1-model">
+            <div class="p-3 bg-light border rounded">
+              <em>"Explain how social, economic and political grievances interacted to produce revolutionary conditions in late 18th-century France."</em><br>
+              This sits at relational because it requires the student to connect causes to each other and to the outcome, not just list them.
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <label for="redraft-2" class="form-label fw-semibold">2. "Students will know the structure of a eukaryotic cell." → Rewrite at the <strong>multistructural</strong> level.</label>
+          <textarea class="form-control" id="redraft-2" rows="2"></textarea>
+          <button class="btn btn-outline-accent btn-sm mt-2" type="button" data-bs-toggle="collapse" data-bs-target="#redraft-2-model">Show model answer</button>
+          <div class="collapse mt-2" id="redraft-2-model">
+            <div class="p-3 bg-light border rounded">
+              <em>"Label and describe the main organelles of a eukaryotic cell."</em><br>
+              This sits at multistructural because it asks for several separate, correct facts without requiring the student to explain how those organelles work together — a deliberate choice here, not a failure.
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2.3 -->
+      <article class="content-card accent-top">
+        <h3>2.3 — Mini case study</h3>
+        <p class="vignette">A first-year research methods module has one summative assessment: a multiple-choice exam asking students to name each stage of the research process and match definitions to terms. The module's published learning outcomes, however, state that students should be able to "design an appropriate research strategy for a novel, unfamiliar problem."</p>
+
+        <div class="mt-3">
+          <label for="case-q" class="form-label fw-semibold">Which SOLO level does the assessment actually test? Which level do the outcomes require? Propose one realistic change.</label>
+          <textarea class="form-control" id="case-q" rows="4"></textarea>
+          <button class="btn btn-outline-accent btn-sm mt-2" type="button" data-bs-toggle="collapse" data-bs-target="#case-model">Show model answer</button>
+          <div class="collapse mt-2" id="case-model">
+            <div class="p-3 bg-light border rounded">
+              <strong>Assessment tests:</strong> largely uni/multistructural — naming stages and matching definitions tests recall of isolated facts.<br>
+              <strong>Outcomes require:</strong> relational, arguably extended abstract — designing a strategy for an unfamiliar problem requires integrating multiple methodological ideas.<br>
+              <strong>One reasonable change:</strong> replace or supplement the MCQ with a task asking students to design a research strategy for an unfamiliar case scenario, justifying each methodological choice. There's no single correct redesign — the point is recognising <em>that</em> a gap exists.
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2.4 Review -->
+      <article class="content-card accent-top">
+        <h3>2.4 — Review</h3>
+        <div class="check-list">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="lo-2-1" data-lo="block2">
+            <label class="form-check-label" for="lo-2-1">I can explain how SOLO connects to constructive alignment</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="lo-2-2" data-lo="block2">
+            <label class="form-check-label" for="lo-2-2">I can use SOLO verbs to write or redraft an outcome at a target level</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="lo-2-3" data-lo="block2">
+            <label class="form-check-label" for="lo-2-3">I can identify the SOLO level an assessment is actually pitched at</label>
+          </div>
+        </div>
+        <p class="mt-3 mb-0"><strong>Before you move on:</strong> think of one assessment in your own context. What SOLO level is it really testing — and does that match what you'd want it to test?</p>
+      </article>
+
+      <nav class="page-pagination" aria-label="Module pagination">
+        <a href="block-1.html" class="btn btn-outline-secondary"><i class="bi bi-arrow-left me-1" aria-hidden="true"></i> Block 1 — What is SOLO?</a>
+        <a href="block-3.html" class="btn btn-accent">Next: Block 3 — Your own work <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+      </nav>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="references" aria-labelledby="ref-title">
+  <div class="container">
+    <h2 id="ref-title" class="h4">Master reference list</h2>
+    <ul class="ref-list">
+      <li>Biggs, J. B., &amp; Collis, K. F. (1982). <em>Evaluating the quality of learning: The SOLO taxonomy</em>. Academic Press.</li>
+      <li>Biggs, J., &amp; Collis, K. F. (1989). Towards a model of school-based curriculum development and assessment using the SOLO taxonomy. <em>Australian Journal of Education, 33</em>(2), 151–163.</li>
+      <li>Biggs, J., &amp; Tang, C. (2011). <em>Teaching for quality learning at university</em> (4th ed.). Open University Press/McGraw-Hill.</li>
+      <li>Biggs, J. (2014). Constructive alignment in university teaching. <em>HERDSA Review of Higher Education, 1</em>, 5–22.</li>
+      <li>Boyle, T. (2003). Design principles for authoring dynamic, reusable learning objects. <em>Australasian Journal of Educational Technology, 19</em>(1), 46–58.</li>
+      <li>Brabrand, C., &amp; Dahl, B. (2009). Using the SOLO taxonomy to analyze competence progression of university science curricula. <em>Higher Education, 58</em>(4), 531–549.</li>
+      <li>Hattie, J., &amp; Brown, G. T. L. (2004). <em>Cognitive processes in asTTle: The SOLO taxonomy</em> (asTTle Technical Report #43). University of Auckland/Ministry of Education.</li>
+      <li>Mayer, R. E., &amp; Moreno, R. (2003). Nine ways to reduce cognitive load in multimedia learning. <em>Educational Psychologist, 38</em>(1), 43–52.</li>
+      <li>Potter, M. K., &amp; Kustra, E. (2012). <em>A primer on learning outcomes and the SOLO taxonomy</em>. Centre for Teaching and Learning, University of Windsor.</li>
+      <li>Digital Technologies Hub. (n.d.). <em>SOLO Taxonomy guide</em>. (CC BY 4.0)</li>
+      <li>Wikipedia contributors. (2025). Structure of observed learning outcome. <em>Wikipedia</em>. (CC BY-SA 4.0)</li>
+      <li>World Wide Web Consortium. (2023). <em>Web Content Accessibility Guidelines (WCAG) 2.2</em>.</li>
+    </ul>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
